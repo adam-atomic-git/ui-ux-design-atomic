@@ -18,14 +18,11 @@ Pick one before choosing hues, at the direction step of `needs/create.md`:
 ## Building the palette
 - Work in OKLCH (`oklch(L C H)`): equal lightness steps look equal; HSL lies (yellow and blue at 50 % do not match).
 - Shades: keep chroma and hue, vary lightness; lower the chroma near white and black (high chroma at the extremes looks garish).
-- The hue is a brand decision, found by method, not by avoiding a list (ban one hue and the next safe one takes its place):
-  1. Write the palette you would give to any calm, serious product. That is your reflex of the moment; it changes with time and model. Lately: pale green tint, near-black green text, deep green or teal button.
-  2. Three candidates, main hues at least 60° apart in OKLCH, each taken from something you can point at in this product's life (a tool's paint, a ticket, a sign, the light at that hour), not from a mood.
-  3. Pick the one that would look wrong on a neighbor's site. It may be the reflex only if the thing pointed at really has that color.
-- Neutrals: chroma 0.005-0.015 toward the brand hue. Plum brand, plum-leaning greys. Not "warm = friendly, cool = tech".
+- The hue is a brand decision. Never blue (~250) or warm orange (~60) by reflex.
+- Neutrals: chroma 0.005-0.015 toward the brand hue. Teal brand, teal-leaning greys. Not "warm = friendly, cool = tech".
 - Roles: primary (1 color, 3-5 shades), neutral (9-11 steps), semantic (success, error, warning, info; 2-3 shades each), surfaces (2-3 levels).
 - No secondary or tertiary color unless a real need appears.
-- Two token layers: primitives (`--plum-500`) and semantics (`--color-primary`). Themes redefine semantics only.
+- Two token layers: primitives (`--teal-500`) and semantics (`--color-primary`). Themes redefine semantics only.
 
 ## Where color goes
 - Accent: primary action, current selection, focus, state. Links stay recognizable as links.

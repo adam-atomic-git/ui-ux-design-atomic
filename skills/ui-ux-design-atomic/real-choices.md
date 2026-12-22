@@ -10,7 +10,7 @@ Never swap one trendy decoration for another (glass, grain, neon, bento).
 - Neon borders → hairline at 6-10 % opacity.
 - Five near-identical text greys → three text roles on one neutral ramp.
 - Everything highlighted → one accent, used once or twice per screen.
-- Cream background with terracotta accent; pale green tint with near-black green text and a deep green or teal button; acid green or neon violet on dark → a color that comes from the product (`reference/color.md`).
+- Cream background with terracotta accent; acid green or neon violet on dark → a color that comes from the product.
 - Pure grey, white text, one old brand color on one button, for a warm or vivid product → a ramp tinted toward its world.
 
 ## Type
