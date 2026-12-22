@@ -10,7 +10,7 @@ Never swap one trendy decoration for another (glass, grain, neon, bento).
 - Neon borders → hairline at 6-10 % opacity.
 - Five near-identical text greys → three text roles on one neutral ramp.
 - Everything highlighted → one accent, used once or twice per screen.
-- Cream background with terracotta accent; acid green or neon violet on dark → a color that comes from the product.
+- Cream background with terracotta accent; pale green tint with near-black green text and a deep green or teal button; acid green or neon violet on dark → a color that comes from the product (`reference/color.md`).
 - Pure grey, white text, one old brand color on one button, for a warm or vivid product → a ramp tinted toward its world.
 
 ## Type
@@ -63,5 +63,6 @@ Never swap one trendy decoration for another (glass, grain, neon, bento).
 
 ## Same look for every product
 - Same layout, type and palette whatever the product → let the direction decide (`needs/create.md`).
+- Every section = heading on the left, list with hairlines on the right; then quoted objections; then a colored closing band → a form taken from the content (`needs/create.md` §3).
 - Hero visual = empty box or generic image → a product preview or an image of its world.
 - Hero or top card on a full-width bright or dark colored block, by default → neutral background, color as a touch (the primary button, one word, the image). A colored band only when the direction chose it.

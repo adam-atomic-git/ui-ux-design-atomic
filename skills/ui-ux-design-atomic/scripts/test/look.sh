@@ -2,6 +2,7 @@
 # Proves look.mjs: every defect found on the trap page, none on the clean page. Run from a folder where Playwright is installed.
 D=$(cd "$(dirname "$0")" && pwd); O=$(mktemp -d); fail=0
 ok() { if [ "$1" = 0 ]; then echo "PASS $2"; else echo "FAIL $2"; fail=1; fi; }
+node "$D/../look.mjs" "$D/look-clean.html" --out "$O" --widths 800 --no-states 2>&1 | grep -E "^(Playwright not found|No browser)" && { echo "SKIPPED: nothing was tested. Run it from a folder where Playwright is installed."; exit 2; }
 out=$(node "$D/../look.mjs" "$D/look-trap.html" --out "$O" --strict); ok $([ $? = 1 ]; echo $?) "strict exit 1"
 for m in 'look-trap-320: page .* wider' 'focus shows nothing on button "No focus ring"' 'Tab never reaches button "Out of reach"' 'not a button or a link: div "Fake button"' 'not a button or a link: div "Quiet fake"' 'at 320px: focus shows nothing on button "Burger"' 'widest: div#wide' 'keyboard trap, Tab stays on button "Trap"'; do
   echo "$out" | grep -q "$m"; ok $? "$m"; done

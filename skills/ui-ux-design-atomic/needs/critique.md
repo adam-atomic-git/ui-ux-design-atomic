@@ -8,6 +8,7 @@ A scored, honest review. Analogy: a car inspection: a checklist the inspector ca
 
 ## 2. Pass A: design review (first, before any grep anchors you)
 Think like a design director.
+- Memory: describe the page as if you saw it yesterday. Nothing specific comes back = a finding, even if everything is clean.
 - AI look: would someone say "AI made this" at once? Check `real-choices.md` and the bans in `core.md`.
 - Whole design: hierarchy, structure, fit with the product's mood, composition, type, color, states, copy, edge cases.
 - Hierarchy grid: what is seen 1st, 2nd, 3rd (blur the screenshot)? Is it what the user came for? Exactly one primary action, ranked secondary and tertiary actions, nav distinct from actions (`core.md` § Action hierarchy)? Sizes, weights and contrast in few clear steps?
@@ -34,7 +35,7 @@ Grep the markup and styles (each hit is a finding; rule out false positives):
 | Clipped shadow | `overflow:\s*hidden` on a parent of shadowed cards or a slider |
 | Three dots | `\.\.\.` in visible copy (use `…`) |
 
-- Then the automatic checks (lot 4 script when present), and by eye: text under 14 px, grey text on tinted surfaces.
+- Then `scripts/check.mjs` and `scripts/look.mjs` (`SKILL.md` § Deliver), and by eye: text under 14 px, grey text on tinted surfaces.
 - Technical audit (when asked): score 0-4 each on accessibility, performance (`reference/performance.md`), responsive, theming (tokens, dark mode), AI look.
 
 ## 4. Usability checks (0-4)

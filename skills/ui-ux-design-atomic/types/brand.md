@@ -13,7 +13,7 @@ Analogy: a shop window. Nobody buys from a window that looks like the one next d
 ## Local shop or trade (no online sales)
 - The page exists to make people call, message or come by: that action stays in the header at every size (`surfaces/web.md`).
 - Address, opening hours (open now or next opening), map link and how to order: one tap from the first screen.
-- No checkout, cart or fake order form without a server: a form may prepare the text message or e-mail.
+- No checkout, cart or fake order form without a server: a form may prepare the text message or e-mail, if its button says so ("Write the e-mail", not "Book") and the phone number or address stands beside it. It is a weak ending: name it in the report as the first thing to connect.
 
 ## Type
 1. Three concrete voice words, physical-object words ("warm, mechanical, opinionated"), not "modern" or "elegant".
@@ -43,7 +43,7 @@ Analogy: a shop window. Nobody buys from a window that looks like the one next d
 - Sections may each have their own visual world if the story asks: consistent voice beats identical treatment.
 
 ## Imagery
-- A brief that implies images (food, hotel, travel, fashion, product, place) ships images. Zero images is a bug. Sourcing rules: `needs/create.md`.
+- A brief that implies images (food, hotel, travel, fashion, product, place) ships images. Zero images is a bug. Sourcing rules: `needs/create.md` §6.
 - One decisive image beats five average ones. Search for the brand's object ("hand-cut pasta on a scratched wooden table", not "Italian food").
 - Alt text in the brand's voice.
 - Product screenshots, data visuals, SVG or canvas scenes count as imagery; a page carried by type alone usually fails.

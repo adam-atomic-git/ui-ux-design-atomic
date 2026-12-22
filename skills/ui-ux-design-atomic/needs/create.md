@@ -25,21 +25,25 @@ Write it into the project's design memory (where: `memory.md`; no project folder
 - Character: 2-3 concrete words. Banned: clean, modern, sleek, minimal, premium.
 - World: the material, place or object the product lives in.
 - Rich moments: 1-2. One rich zone per screen (rendered object, crafted chart, image of the product's world); the rest calm.
-- Signature: one detail that belongs to this product only.
+- Signature: one thing from this trade that does a job on the screen: it shows the state, the order, the size or the way in (a theatre's seating plan that is also the price list). Large, on the first screen, impossible to move to another product.
+- Three candidates for the signature before choosing. The first one that came is kept only if it beats the other two.
 
 Then:
 - Scene sentence: who, where, under what light, in what mood. Add detail until it forces light or dark.
 - "Dashboard" decides nothing; "on-call engineer reading an alert at 2 a.m. in the dark" decides.
 - Color strategy: Restrained, Committed, Full palette or Drenched (doses in `reference/color.md`); never Restrained by reflex.
 - 2-3 named anchors: real products, brands, objects. Not adjectives.
+- Palette: three candidates, method in `reference/color.md`.
 - Plan: 4-6 colors with their role, fonts, a layout sketch per screen or section.
 - Per screen, before the sketch: what matters most, what belongs together, what can wait. Skipped = a list dressed up as a UI.
 
-## 3. Three tests before building
+## 3. Tests before building
 - Swap: put another product's name on the plan. Still fits? Push copy, visual, signature.
 - Neighbor: would a similar request ("same for a dentist instead of a lawyer") give the same plan? Then it is a template.
 - Reflex: theme and palette guessable from the industry alone ("finance = navy and gold")? Rework scene and strategy.
-- Literal symbol: the industry's own sign, tool or raw material used as the whole theme? Same trap: everyone in the field thinks of it first.
+- Literal symbol: the trade's own sign, tool or material used as ornament or theme (a texture, an icon, a pun) = trap, everyone thinks of it first. The same object put to work, carrying real information, is often the best signature: keep it.
+- Tomorrow: how would someone describe this page the day after, in one sentence? "The green one, very clean" = no signature yet. Correct and forgettable is a failure, not a safe result.
+- Skeleton: write the list of sections with their form. Default list (title left and photo right, three short points, heading left with a ruled list right, quoted objections, colored closing band)? At least two sections take their form from their content instead: a route, a day, a scale, a plan, a comparison.
 - One level deeper: aesthetic family guessable from "industry + what it should not be"? Same trap. Catalog: `real-choices.md`.
 
 ## 4. Visual direction (gate)
@@ -68,7 +72,8 @@ Read each image like a spec before coding:
 Build in passes: structure, visual system, states, motion and media, responsive.
 - Real content; no placeholder, dead link, fake control or invented proof (`core.md`).
 - Image-led briefs (food, travel, hotel, fashion, product): real or sourced images, not CSS scenery.
-- Check every image URL loads; fewer sure images beat guessed ones.
+- Sourcing: `node <this skill's folder>/scripts/photos.mjs "<search>" "<search 2>" --out <temporary folder>` puts free photos on one numbered sheet, `--get` downloads the chosen ones and gives the credit line. Two rounds at most; nothing good = draw the subject or show the product, and list the missing photo in the report. Never write your own image scraper.
+- An illustration standing in for a photo that is the proof (a defect, a dish, a place) weakens it: use a photo there, or change what the proof is.
 - Semantic HTML, every state from `core.md`, keyboard paths, no hover-only feature.
 - Hero: one focal point, title on 1-3 lines, no chips, fake stats or tiny logos.
 - On a small laptop and on a phone (390 × 844) the first screen shows title, support text, CTA and at least the start of the visual.

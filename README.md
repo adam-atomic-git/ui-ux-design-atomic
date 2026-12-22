@@ -45,6 +45,15 @@ node skills/ui-ux-design-atomic/scripts/look.mjs http://localhost:3000 --out sho
   - It puts every control on one image: at rest, under the mouse, with keyboard focus. A second image shows the keyboard focus on the smallest phone.
 - Both only report. Add `--strict` to make them fail in CI.
 
+## Free photos
+
+```
+node skills/ui-ux-design-atomic/scripts/photos.mjs "clay hands" "pottery kiln" --out /tmp/photos
+node skills/ui-ux-design-atomic/scripts/photos.mjs --get 3,7 --out /tmp/photos --to public/images
+```
+
+`photos.mjs` searches Wikimedia Commons, then Openverse, and puts what it finds on one numbered image. Pick the numbers, it downloads them and gives you the credit line to show on the page. It keeps only CC0, public domain, CC BY and CC BY-SA. Both services limit how often you can ask, so it sometimes comes back empty; it tells you when that's the reason.
+
 ## Your own taste
 
 Put your rules in `skills/ui-ux-design-atomic/private/INDEX.md`: fonts you like, recipes you reuse. The skill reads that file when it exists, it wins over the default rules, and git ignores it. Keep a copy elsewhere, since a plugin update can replace the folder.
@@ -52,7 +61,7 @@ Put your rules in `skills/ui-ux-design-atomic/private/INDEX.md`: fonts you like,
 ## Requirements
 
 - Node 18 or newer. `check.mjs` has no dependencies and only reads.
-- `look.mjs` needs Playwright: `npm i -D playwright && npx playwright install chromium`.
+- `look.mjs` needs Playwright: `npm i -D playwright && npx playwright install chromium`. `photos.mjs` uses it for the numbered image; without it you get the thumbnails in a folder.
 - Known limits: `look.mjs` doesn't open closed menus or dialogs, and doesn't drive native apps. A clickable `div` wired in JavaScript only shows up as a note. It sees that focus changes something on screen; whether the change is strong enough is for you to judge on the image.
 
 For a full design system (tokens, components, audit), see [design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic).

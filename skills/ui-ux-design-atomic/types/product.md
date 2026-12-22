@@ -18,7 +18,7 @@ Ask first: is it a work tool used for hours, or a personal app opened for a few 
   - Options in a list say why each one fits this person (on their way, minutes of detour, distance, match) and are sorted by it; the header names the order when it is not the obvious one (time, name). Show only options the person can actually take now. Times shown in that list never run backwards: if the fit order would scramble them, sort by time and keep the fit on each row. Scarcity (last seat, last unit) gets a word or color of its own.
   - What they gain is shown in their own units, compared to something people already count in (last month, a goal), not an odd reference (a precise date), never a bare total.
   - Color: neutral surfaces; the main card may take a light, low-chroma tint of the accent, never a full bright or dark colored block. Color goes to the answer, the primary action and state. A strong colored block only when the direction names it as the signature (`reference/color.md`).
-  - The world is the person's life around the task, not the industry's literal symbol (see the Reflex test in `needs/create.md`).
+  - The world is the person's life around the task. An object they already use for it may carry the information (Literal symbol test, `needs/create.md`); as decoration it stays out.
 
 ## Daily habit (an app meant to be opened every day)
 Sources: Mobbin, study of 859 streak designs (Dec. 2026); Smashing Magazine, streak system (Feb. 2026); Duolingo blog, streak (2022).
@@ -45,11 +45,12 @@ Sources: Mobbin, study of 859 streak designs (Dec. 2026); Smashing Magazine, str
 - Two space levels only: 8-12 px inside a section, 24-32 px between sections (or one card per section). Everything at the same distance = no structure.
 - List rows share one template: what (title, one sub-line) on the left, state or amount on the right, aligned from row to row; the row tap opens the detail. Row actions follow `core.md` § Action hierarchy (tertiary, or inside the detail).
 - Predictable grids and standard patterns (top bar, side navigation, tabs, breadcrumbs, command palette): users move faster when the structure is expected.
-- Density is allowed when users need it: many rows, many labels.
+- Density is allowed when users need it: many rows, many labels. On a phone, a working list shows at least 4 rows on the first screen: one or two lines per row, the rest in the detail; filters and search folded into one line.
 - Responsive changes the structure (sidebar collapses, table adapts, columns drop), not the font size.
 
 ## Components
 - Every control ships all its states (`core.md`); none half-done.
+- An action on a group (mark both, order all) never removes the action on one item; the two are far enough apart not to be confused.
 - Same shape, same control vocabulary, same icons on every screen. Building one: `needs/component.md`.
 - Empty states teach the next step; loading is a skeleton of the real layout.
 
