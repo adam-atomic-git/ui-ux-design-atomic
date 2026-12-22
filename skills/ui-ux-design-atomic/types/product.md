@@ -48,6 +48,8 @@ Sources: Mobbin, study of 859 streak designs (Dec. 2026); Smashing Magazine, str
 - Two space levels only: 8-12 px inside a section, 24-32 px between sections (or one card per section). Everything at the same distance = no structure.
 - List rows share one template: what (title, one sub-line) on the left, state or amount on the right, aligned from row to row; the row tap opens the detail. Row actions follow `core.md` § Action hierarchy (tertiary, or inside the detail).
 - Predictable grids and standard patterns (top bar, side navigation, tabs, breadcrumbs, command palette): users move faster when the structure is expected.
+- What is under way and could go wrong (late, due today, waiting for someone) stays visible without a click, with its date, its amount and its next action; the late one comes first and is marked.
+- Nothing is unfolded on arrival: the screen opens on the list and the pending work. A detail opens on click, holds only what helps decide or act, and never pushes the list off the screen.
 - Density is allowed when users need it: many rows, many labels. On a phone, a working list shows at least 4 rows on the first screen: one or two lines per row, the rest in the detail; filters and search folded into one line.
 - Responsive changes the structure (sidebar collapses, table adapts, columns drop), not the font size.
 

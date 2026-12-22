@@ -33,6 +33,7 @@ Analogy: a shop window. Nobody buys from a window that looks like the one next d
 
 ## Color
 - Tinted by default: character comes from photo, type and words first, color second. Doses: `reference/color.md`.
+- Calm is not bland. A pale page + a neutral sans + a small button = nobody remembers it. Keep at least two of these: a headline font with a recognizable shape that fits the trade, a deep field (dark green, navy, brown) behind the first screen, a large warm photo, a headline only this place could say.
 - Name a real reference for the strategy (a brand, a shop front, a printed object) and take its dose, not only its hue.
 - When a cultural palette is the obvious pull (red and gold for a Chinese restaurant), reach past it; let type, images and copy carry the culture.
 
