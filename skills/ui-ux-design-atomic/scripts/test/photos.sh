@@ -20,4 +20,6 @@ echo "$out" | grep -q "★ Public"; ok $? "photographers' list gets a star"
 echo "$out" | grep "Free one" | grep -qv "★"; ok $? "no star without a reason"
 echo "$out" | grep -q "Two cats asleep" && ! echo "$out" | grep -q "intricate"; ok $? "whole words only (cat, not intricate)"
 echo "$out" | grep -q "CONTACT LEAK"; ok $([ $? = 1 ]; echo $?) "contact page sent to Wikimedia only"
+MODE=star run "cat" --out "$O/e" >/dev/null; run --get 1 2 --out "$O/e" --to "$O/f" >/dev/null; ok $? "numbers split by spaces"
+[ "$(ls "$O/f" | wc -l | tr -d ' ')" = 2 ]; ok $? "both files written"
 exit $fail

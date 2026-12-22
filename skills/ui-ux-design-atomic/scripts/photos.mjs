@@ -24,7 +24,7 @@ for (let i = 0; i < argv.length; i++) {
   const a = argv[i];
   if (a === "--out") out = argv[++i];
   else if (a === "--n") n = +argv[++i] || n;
-  else if (a === "--get") get = String(argv[++i]).split(",").map(Number);
+  else if (a === "--get") { get = []; while (/^[\d,]+$/.test(argv[i + 1] || "")) get.push(...argv[++i].split(",").filter(Boolean).map(Number)); }
   else if (a === "--to") to = argv[++i];
   else if (a === "--width") width = +argv[++i] || width;
   else if (a === "--any-shape") anyShape = true;
