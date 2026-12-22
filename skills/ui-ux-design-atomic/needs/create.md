@@ -25,15 +25,15 @@ Write it into the project's design memory (where: `memory.md`; no project folder
 - Character: 2-3 concrete words. Banned: clean, modern, sleek, minimal, premium.
 - World: the material, place or object the product lives in.
 - Rich moments: 1-2. One rich zone per screen (rendered object, crafted chart, image of the product's world); the rest calm.
-- Signature: one thing from this trade that does a job on the screen: it shows the state, the order, the size or the way in (a theatre's seating plan that is also the price list). Large, on the first screen, impossible to move to another product.
+- Signature: one thing from this trade that does a job on the screen: it shows the state, the order, the size or the way in (a theatre's seating plan that is also the price list). On the first screen, impossible to move to another product. It never takes the place of the main answer and its action: those are read first.
 - Three candidates for the signature before choosing. The first one that came is kept only if it beats the other two.
 
 Then:
 - Scene sentence: who, where, under what light, in what mood. Add detail until it forces light or dark.
 - "Dashboard" decides nothing; "on-call engineer reading an alert at 2 a.m. in the dark" decides.
-- Color strategy: Restrained, Committed, Full palette or Drenched (doses in `reference/color.md`); never Restrained by reflex.
+- Color strategy: Restrained, Tinted, Full palette or Drenched (doses in `reference/color.md`).
 - 2-3 named anchors: real products, brands, objects. Not adjectives.
-- Palette: three candidates, method in `reference/color.md`.
+- Palette: three candidates, compared as small first screens, not as swatches; doses in `reference/color.md`.
 - Plan: 4-6 colors with their role, fonts, a layout sketch per screen or section.
 - Per screen, before the sketch: what matters most, what belongs together, what can wait. Skipped = a list dressed up as a UI.
 
@@ -42,7 +42,7 @@ Then:
 - Neighbor: would a similar request ("same for a dentist instead of a lawyer") give the same plan? Then it is a template.
 - Reflex: theme and palette guessable from the industry alone ("finance = navy and gold")? Rework scene and strategy.
 - Literal symbol: the trade's own sign, tool or material used as ornament or theme (a texture, an icon, a pun) = trap, everyone thinks of it first. The same object put to work, carrying real information, is often the best signature: keep it.
-- Tomorrow: how would someone describe this page the day after, in one sentence? "The green one, very clean" = no signature yet. Correct and forgettable is a failure, not a safe result.
+- Tomorrow: how would someone describe this page the day after, in one sentence? "The green one, very clean" = no signature yet. The answer is an idea, a photo, a sentence or a form, never "the bright yellow one": loud color is not a signature.
 - Skeleton: write the list of sections with their form. Default list (title left and photo right, three short points, heading left with a ruled list right, quoted objections, colored closing band)? At least two sections take their form from their content instead: a route, a day, a scale, a plan, a comparison.
 - One level deeper: aesthetic family guessable from "industry + what it should not be"? Same trap. Catalog: `real-choices.md`.
 
@@ -71,8 +71,8 @@ Read each image like a spec before coding:
 ## 6. Build to production
 Build in passes: structure, visual system, states, motion and media, responsive.
 - Real content; no placeholder, dead link, fake control or invented proof (`core.md`).
-- Image-led briefs (food, travel, hotel, fashion, product): real or sourced images, not CSS scenery.
-- Sourcing: `node <this skill's folder>/scripts/photos.mjs "<search>" "<search 2>" --out <temporary folder>` puts free photos on one numbered sheet, `--get` downloads the chosen ones and gives the credit line. Two rounds at most; nothing good = draw the subject or show the product, and list the missing photo in the report. Never write your own image scraper.
+- Subjects with people, animals, places, food or objects: real photos first, large on the first screen, the subject alive and facing us or in action, good light. A dull or clinical photo is worse than another subject: keep searching. A drawing only when no good photo exists or the brief asks.
+- Sourcing: `node <this skill's folder>/scripts/photos.mjs "<search>" "<search 2>" --out <temporary folder>` puts free photos on one numbered sheet, `--get` downloads the chosen ones and gives the credit line. Two rounds at most; nothing good = change the subject of the photo once, then draw or show the product, and list the missing photo in the report. Never write your own image scraper.
 - An illustration standing in for a photo that is the proof (a defect, a dish, a place) weakens it: use a photo there, or change what the proof is.
 - Semantic HTML, every state from `core.md`, keyboard paths, no hover-only feature.
 - Hero: one focal point, title on 1-3 lines, no chips, fake stats or tiny logos.

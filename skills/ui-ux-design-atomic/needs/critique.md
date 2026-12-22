@@ -12,6 +12,7 @@ Think like a design director.
 - AI look: would someone say "AI made this" at once? Check `real-choices.md` and the bans in `core.md`.
 - Whole design: hierarchy, structure, fit with the product's mood, composition, type, color, states, copy, edge cases.
 - Hierarchy grid: what is seen 1st, 2nd, 3rd (blur the screenshot)? Is it what the user came for? Exactly one primary action, ranked secondary and tertiary actions, nav distinct from actions (`core.md` § Action hierarchy)? Sizes, weights and contrast in few clear steps?
+- Color dose: any large vivid area, more than one vivid hue, dark text on a vivid button, status color on most rows (`reference/color.md`, `types/product.md`)?
 - Structure: does each block have a title saying what it is? Can you tell why each item is there? Two space levels (inside, between), rows on one template?
 - Mental load: count options at each decision point (≤ 4 is easy, 5-7 group them, 8+ overload). Does the user have to remember something from a previous screen?
 - Emotional path: the peak and the end of the task, reassurance at risky moments.

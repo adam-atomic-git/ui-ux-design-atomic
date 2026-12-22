@@ -65,4 +65,5 @@ Never swap one trendy decoration for another (glass, grain, neon, bento).
 - Same layout, type and palette whatever the product → let the direction decide (`needs/create.md`).
 - Every section = heading on the left, list with hairlines on the right; then quoted objections; then a colored closing band → a form taken from the content (`needs/create.md` §3).
 - Hero visual = empty box or generic image → a product preview or an image of its world.
-- Hero or top card on a full-width bright or dark colored block, by default → neutral background, color as a touch (the primary button, one word, the image). A colored band only when the direction chose it.
+- Hero or top card on a full-width bright or dark colored block, by default → neutral background, color as a touch (the primary button, one word, the image). A vivid block only when the brief or the brand asks for it.
+- Two or three vivid blocks side by side (yellow, magenta, plum) to look bold → one calm surface; the photo and the headline carry the energy.

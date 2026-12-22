@@ -17,7 +17,8 @@ Ask first: is it a work tool used for hours, or a personal app opened for a few 
   - The one answer they open it for (when, how much, what next) is the biggest thing on the screen.
   - Options in a list say why each one fits this person (on their way, minutes of detour, distance, match) and are sorted by it; the header names the order when it is not the obvious one (time, name). Show only options the person can actually take now. Times shown in that list never run backwards: if the fit order would scramble them, sort by time and keep the fit on each row. Scarcity (last seat, last unit) gets a word or color of its own.
   - What they gain is shown in their own units, compared to something people already count in (last month, a goal), not an odd reference (a precise date), never a bare total.
-  - Color: neutral surfaces; the main card may take a light, low-chroma tint of the accent, never a full bright or dark colored block. Color goes to the answer, the primary action and state. A strong colored block only when the direction names it as the signature (`reference/color.md`).
+  - The answer, its detail and its button sit together in one block that stands out from the page: a light tint of the accent (chroma 0.03-0.06), generous padding, one full-width primary button. Everything else stays on the plain page, visibly quieter. Without that block the screen is a flat list; with two of them nothing leads.
+  - Never a full bright or dark colored block. Color goes to that block, the primary action and state (`reference/color.md`).
   - The world is the person's life around the task. An object they already use for it may carry the information (Literal symbol test, `needs/create.md`); as decoration it stays out.
 
 ## Daily habit (an app meant to be opened every day)
@@ -37,6 +38,8 @@ Sources: Mobbin, study of 859 streak designs (Dec. 2026); Smashing Magazine, str
 ## Color
 - Work tools: Restrained by default, tinted neutrals, one accent. One screen can earn more (a report carried by one category color, a welcome screen).
 - Accent only for the primary action, the current selection and state. Never on inactive things.
+- Neutral does not mean flat: one zone per screen leads (what needs a decision now), set apart by a light tint, a larger title or number, and the only filled button.
+- Status color is for exceptions. More than about a third of the rows colored = nothing stands out: keep color for the worst state, write the others in plain text. A state is shown once per row, and never repeated in a second colored widget beside the list.
 - A second neutral layer for sidebars, toolbars and panels, slightly warmer or cooler than the content.
 - One named color per state (hover, focus, active, disabled, selected, loading, error, warning, success, info), the same everywhere.
 

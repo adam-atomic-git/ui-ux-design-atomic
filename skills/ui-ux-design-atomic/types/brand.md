@@ -32,8 +32,8 @@ Analogy: a shop window. Nobody buys from a window that looks like the one next d
 - No mono as a costume for "technical"; no all-caps body text.
 
 ## Color
-- Committed, full palette or drenched are allowed and expected; restraint needs a reason. Details: `reference/color.md`.
-- Name a real reference for the strategy ("one orange drench like a type foundry", "black monochrome like a dev platform").
+- Tinted by default: character comes from photo, type and words first, color second. Doses: `reference/color.md`.
+- Name a real reference for the strategy (a brand, a shop front, a printed object) and take its dose, not only its hue.
 - When a cultural palette is the obvious pull (red and gold for a Chinese restaurant), reach past it; let type, images and copy carry the culture.
 
 ## Layout
@@ -54,7 +54,7 @@ Analogy: a shop window. Nobody buys from a window that looks like the one next d
 ## Brand bans (on top of `core.md`)
 - Big rounded icon tiles above every heading.
 - The same tiny tracked uppercase label above every section.
-- Timid palette + average layout: safe is invisible.
+- Average layout, average words, no strong image: safe is invisible. Fix those, not the volume of the color.
 
 ## Reading (docs, long articles)
 - The text is the product: line length 65-75 characters, comfortable leading, clear heading levels, a visible place in the document (table of contents, progress).
