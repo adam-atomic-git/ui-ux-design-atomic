@@ -52,7 +52,7 @@ node skills/ui-ux-design-atomic/scripts/photos.mjs "clay hands" "pottery kiln" -
 node skills/ui-ux-design-atomic/scripts/photos.mjs --get 3,7 --out /tmp/photos --to public/images
 ```
 
-`photos.mjs` searches Wikimedia Commons, then Openverse, and puts what it finds on one numbered image. Pick the numbers, it downloads them and gives you the credit line to show on the page. It keeps only CC0, public domain, CC BY and CC BY-SA. Both services limit how often you can ask, so it sometimes comes back empty; it tells you when that's the reason.
+`photos.mjs` searches Wikimedia Commons, the WordPress Photo Directory, then Openverse, and puts what it finds on one numbered image. A ★ marks the ones photographers picked for their quality. Pick the numbers, it downloads them and gives you the credit line to show on the page. It keeps only CC0, public domain, CC BY and CC BY-SA. These services limit how often you can ask, so it sometimes comes back empty; it tells you when that's the reason. Wikimedia asks tools to name a contact page: the script sends it this repository's address, nothing about you. If you fork it, put your own.
 
 ## Your own taste
 

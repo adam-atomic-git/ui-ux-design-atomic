@@ -1,6 +1,6 @@
 {
   "name": "ui-ux-design-atomic",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "One design skill for websites, web apps, mobile and Mac apps: it reads what exists, picks the rules for the surface, the type of product and the need, then checks the result in a real browser (phone and desktop, mouse and keyboard).",
   "license": "MIT",
   "keywords": ["design", "ui", "ux", "frontend", "motion", "accessibility"],

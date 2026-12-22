@@ -15,4 +15,9 @@ out=$(MODE=busy run "clay hands" --out "$O/b"); ok $([ $? = 1 ]; echo $?) "refus
 echo "$out" | grep -q "refused or were busy"; ok $? "refusal said plainly"
 out=$(MODE=category run "clay hands" --out "$O/c"); ok $? "file search busy, category search used"
 echo "$out" | grep -q '"clay hands": 2 photos'; ok $? "same two kept"
+out=$(MODE=star run "cat" --out "$O/d"); ok $? "starred search exit 0"
+echo "$out" | grep -q "★ Public"; ok $? "photographers' list gets a star"
+echo "$out" | grep "Free one" | grep -qv "★"; ok $? "no star without a reason"
+echo "$out" | grep -q "Two cats asleep" && ! echo "$out" | grep -q "intricate"; ok $? "whole words only (cat, not intricate)"
+echo "$out" | grep -q "CONTACT LEAK"; ok $([ $? = 1 ]; echo $?) "contact page sent to Wikimedia only"
 exit $fail
