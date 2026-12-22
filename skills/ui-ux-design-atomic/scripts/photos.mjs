@@ -8,7 +8,7 @@
 //   --any-shape  keep very wide or very tall pictures too
 // Sources: Wikimedia Commons, then Openverse when Commons gives too little. Only CC0, public domain, CC BY, CC BY-SA.
 // CC BY and BY-SA need a visible credit: --get prints the line to put on the page.
-// Search in English, 2-3 concrete words ("wet clay hands"), not a mood. Two rounds at most, then draw or show the product.
+// Search in English, 2-3 concrete words ("wet clay hands"), not a mood. Two rounds at most, then draw or show the product (a refused search is not a round).
 // Exit 1: nothing found, or a download failed. Without Playwright: no sheet, thumbnails are in <folder>/thumbs.
 import fs from "node:fs";
 import path from "node:path";
@@ -128,7 +128,7 @@ for (const q of queries) {
   console.log(`"${q}": ${count} photos`);
 }
 for (const p of problems) console.log(p);
-if (!found.length && problems.size) stop("The photo services refused or were busy: this says nothing about your words. Try once more later in the work, then do without: draw it, or show the product itself.", 1);
+if (!found.length && problems.size) stop("The photo services refused or were busy: this says nothing about your words. Build the rest of the page with the photo's place kept, then search again, one search per command, at least twice, a few minutes apart. Still refused at the end: do without, and say in the report which photo is missing.", 1);
 if (!found.length) stop("Nothing usable. One more search with simpler words, then do without: draw it, or show the product itself.", 1);
 
 const thumbs = path.join(out, "thumbs");
