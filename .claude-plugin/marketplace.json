@@ -1,0 +1,12 @@
+{
+  "name": "ui-ux-design-atomic-marketplace",
+  "owner": { "name": "adam-atomic-git" },
+  "metadata": { "description": "Design skill plugin." },
+  "plugins": [
+    {
+      "name": "ui-ux-design-atomic",
+      "source": "./",
+      "description": "Teaches Claude to design websites, web apps, mobile and Mac apps, then check them on screen."
+    }
+  ]
+}

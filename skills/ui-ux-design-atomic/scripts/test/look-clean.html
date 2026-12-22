@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>clean</title>
+<style>:root{color-scheme:light dark}body{margin:0;padding:24px;font:16px system-ui}:focus-visible{outline:3px solid #06c;outline-offset:2px}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px}a:hover,button:hover,summary:hover{background:#9bd;color:#000}a,button{display:inline-block;padding:12px}.sr{position:absolute;opacity:0;width:1px;height:1px}.sr:focus-visible+label{outline:3px solid #06c}</style>
+<a class="skip" href="#m">Skip to content</a>
+<main id="m"><a href="#x">Link</a> <button>Save</button>
+<fieldset><label><input type="radio" name="r" checked> One</label><label><input type="radio" name="r"> Two</label></fieldset>
+<label>Name <input name="n"></label>
+<details><summary>More</summary><a href="#y">Hidden until open</a></details>
+<label>Day <input type="date"></label><label>Search <input autofocus name="q"></label>
+<fieldset disabled><button>Off</button><input aria-label="Off too"></fieldset>
+<span style="position:relative"><input type="checkbox" id="c" class="sr"><label for="c" style="margin-left:60px">Switch</label></span>
+<x-box></x-box><div role="tablist"><button role="tab" aria-selected="true">A</button><button role="tab" tabindex="-1">B</button></div></main><script>customElements.define("x-box",class extends HTMLElement{constructor(){super();this.attachShadow({mode:"open"}).innerHTML="<button>1</button><button>2</button><button>3</button><button>4</button>"}})</script></html>

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>trap</title>
+<style>body{margin:0;padding:24px;font:16px system-ui;background:#fafafa;color:#222}button,a{margin:12px;padding:12px}#nofocus:focus{outline:none}#wide{width:1600px;height:10px;background:#ccc}#fake{cursor:pointer;padding:12px}#good:hover{background:#cde}
+#burger{display:none}@media(max-width:600px){#burger{display:inline-block}}#burger:focus{outline:none}#late{opacity:0;animation:in 1s 2s forwards}@keyframes in{to{opacity:1}}</style>
+<button id="good">Good</button>
+<button id="nofocus">No focus ring</button>
+<button tabindex="-1">Out of reach</button>
+<div id="fake" onclick="1">Fake button</div>
+<main tabindex="-1"><div onclick="1">Quiet fake</div></main>
+<button id="burger">Burger</button>
+<div style="overflow-x:auto"><div class="slide" style="width:3000px">Slide</div></div>
+<p id="late">Late text</p>
+<div id="wide"></div>
+<button id="trap">Trap</button>
+<script>trap.addEventListener("keydown",e=>{if(e.key==="Tab")e.preventDefault()})</script></html>
