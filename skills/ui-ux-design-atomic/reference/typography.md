@@ -27,7 +27,7 @@ Analogy: a good voice on the radio; you follow the story, not the voice.
 
 ## Choosing and pairing
 - One family in several weights often beats two families.
-- A second family only for real contrast: serif + sans, geometric + humanist, condensed display + wide body. Never two near-identical faces (two geometric sans).
+- A second family only for real contrast: serif + sans, geometric + humanist, expressive display + plain body. Never two near-identical faces (two geometric sans).
 - Anti-reflexes: a tech brief does not need a "warm" serif; a children's product does not need a rounded font; "modern" does not mean geometric sans.
 - System stack (`system-ui, -apple-system, "Segoe UI", sans-serif`): native, instant, legitimate for apps.
 - 3-4 weights at most (e.g. 400, 500, 600, 700), each with one role; load only those.

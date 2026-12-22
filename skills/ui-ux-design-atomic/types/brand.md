@@ -28,12 +28,14 @@ Analogy: a shop window. Nobody buys from a window that looks like the one next d
 - An existing brand keeps its fonts and lane: these lists are for new choices.
 - One family with strong weight and size contrast beats a timid display + body pair. Two families only when the voice needs it.
 - Weight comes from the chosen font, never 800-900 by reflex.
+- Headlines at the font's normal width: character comes from the letter shapes. Condensed (a condensed family, `font-stretch` or `wdth` under 100) only when the trade speaks in posters (sport, concerts, press), never to make a long headline fit: cut words or lower the size.
 - Fluid headings with `clamp()`, ratio ≥ 1.25 between steps. Light text on dark: line-height +0.05 to 0.1.
 - No mono as a costume for "technical"; no all-caps body text.
 
 ## Color
 - Tinted by default: character comes from photo, type and words first, color second. Doses: `reference/color.md`.
-- Calm is not bland. A pale page + a neutral sans + a small button = nobody remembers it. Keep at least two of these: a headline font with a recognizable shape that fits the trade, a deep field (dark green, navy, brown) behind the first screen, a large warm photo, a headline only this place could say.
+- Calm is not bland. A pale page + a neutral sans + a small button = nobody remembers it. Keep at least two of these: a headline font with a recognizable shape that fits the trade, a large warm photo, a softly tinted area that holds one block, a headline only this place could say.
+- First screen background: light by default, above all with warm photos, which already bring the color. Deep (dark green, navy, brown) only when the place is really lived in low light (a cinema, a cocktail bar, a planetarium) or the existing brand is dark. A late opening hour or a serious subject is not a reason.
 - Name a real reference for the strategy (a brand, a shop front, a printed object) and take its dose, not only its hue.
 - When a cultural palette is the obvious pull (red and gold for a Chinese restaurant), reach past it; let type, images and copy carry the culture.
 
