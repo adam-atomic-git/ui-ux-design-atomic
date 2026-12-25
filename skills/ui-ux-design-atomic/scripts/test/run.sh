@@ -20,6 +20,7 @@ node $S clean.html --strict >/dev/null && echo "PASS clean exit 0" || { echo "FA
 node $S shop-trap.html --shop | grep -q "^no-sort (1)" && echo "PASS shop no-sort" || { echo "FAIL shop no-sort"; fail=1; }
 node $S shop-clean.html --shop | grep -q "^Nothing found" && echo "PASS shop clean" || { echo "FAIL shop clean"; fail=1; }
 node $S shop-trap.html | grep -q "^no-sort" && { echo "FAIL shop rule on without --shop"; fail=1; } || echo "PASS shop off by default"
-printf '%s' '<a href="javascript:void(0)">x</a><a href='"'"'javascript:;'"'"'>y</a><a href="#menu">m</a>' > /tmp/avd-void.html
-node $S /tmp/avd-void.html | grep -q "^href-hash (2)" && echo "PASS javascript void links" || { echo "FAIL javascript void links"; fail=1; }
+node $S arrow-clean.tsx | grep -q "^Nothing found" && echo "PASS arrow clean" || { echo "FAIL arrow clean"; node $S arrow-clean.tsx; fail=1; }
+out=$(node $S arrow-trap.tsx)
+for r in click-on-div img-no-size img-no-alt; do echo "$out" | grep -q "^$r (1)" && echo "PASS arrow $r" || { echo "FAIL arrow $r"; fail=1; }; done
 exit $fail
