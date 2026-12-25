@@ -224,7 +224,8 @@ for (const f of files) {
   const isScript = SCRIPT.has(ext);
   const fr = args.fr || /<html[^>]*\blang\s*=\s*["']fr/i.test(src) || (isScript && anyFr);
   const lines = src.split("\n");
-  const codeView = stripBlocks(src, /\/\*[\s\S]*?\*\/|<!--[\s\S]*?-->/g);
+  let codeView = stripBlocks(src, /\/\*[\s\S]*?\*\/|<!--[\s\S]*?-->/g);
+  if ([".scss", ".js", ".mjs", ".jsx", ".ts", ".tsx"].includes(ext)) codeView = stripBlocks(codeView, /(?<![:\w(])\/\/[^\n]*/g);
   const textView = isMarkup ? textOnly(src, ext) : isScript ? jsText(src) : "";
   for (const r of RULES) {
     if (r.markup && !isMarkup) continue;
