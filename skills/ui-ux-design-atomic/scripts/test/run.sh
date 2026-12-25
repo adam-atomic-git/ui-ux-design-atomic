@@ -23,4 +23,6 @@ node $S shop-trap.html | grep -q "^no-sort" && { echo "FAIL shop rule on without
 node $S arrow-clean.tsx | grep -q "^Nothing found" && echo "PASS arrow clean" || { echo "FAIL arrow clean"; node $S arrow-clean.tsx; fail=1; }
 out=$(node $S arrow-trap.tsx)
 for r in click-on-div img-no-size img-no-alt; do echo "$out" | grep -q "^$r (1)" && echo "PASS arrow $r" || { echo "FAIL arrow $r"; fail=1; }; done
+node $S zoom-1.5.html | grep -q "^zoom-blocked" && { echo "FAIL maximum-scale=1.5 reported"; fail=1; } || echo "PASS maximum-scale=1.5 allowed"
+node $S zoom-1.html | grep -q "^zoom-blocked (1)" && echo "PASS maximum-scale=1 blocked" || { echo "FAIL maximum-scale=1"; fail=1; }
 exit $fail
