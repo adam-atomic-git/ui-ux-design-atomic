@@ -105,7 +105,7 @@ const RULES = [
   { id: "click-on-div", group: "floor", fix: "<button> for an action, <a href> for a link", markup: true, run: (s) => openTags(s, /<(div|span|li|td|p|section)\b/g).filter((t) => { const m = t.tag.match(/\bon(click|Click)\s*=\s*([\s\S]{0,60})/); return m && !/stopPropagation/.test(m[2]); }).map((t) => t.index) },
   { id: "img-no-size", group: "floor", fix: "width and height on <img> (no layout shift)", markup: true, run: (s) => openTags(s, /<img\b/g).filter((t) => !/\bwidth\s*=/.test(t.tag) || !/\bheight\s*=/.test(t.tag)).map((t) => t.index) },
   { id: "img-no-alt", group: "floor", fix: 'alt text, or alt="" when decorative', markup: true, run: (s) => openTags(s, /<img\b/g).filter((t) => !/\balt\s*=/.test(t.tag)).map((t) => t.index) },
-  { id: "href-hash", group: "floor", fix: "a real target, or a <button> for an action", markup: true, run: re(/href\s*=\s*["']#["']/g) },
+  { id: "href-hash", group: "floor", fix: "a real target, or a <button> for an action", markup: true, run: re(/href\s*=\s*["'](?:#|javascript:(?:void\(0\)|;))["']/g) },
   { id: "placeholder-left", group: "floor", fix: "fill it with the real content, or remove the element and list what is missing in the report", kind: "text", run: re(/\[[^\]\n<>]*[A-Za-zÀ-ÿ]{2,}[^\]\n<>]*\]|lorem ipsum|\b(TODO|TBD|FIXME)\b/gi) },
   { id: "three-dots", group: "floor", fix: "… (one character), not ...", kind: "text", run: re(/(?<!\.)\.\.\.(?!\.)/g) },
   // Autopilot looks (real-choices.md)
