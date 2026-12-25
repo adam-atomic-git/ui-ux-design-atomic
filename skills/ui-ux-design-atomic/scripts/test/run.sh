@@ -20,4 +20,10 @@ node $S clean.html --strict >/dev/null && echo "PASS clean exit 0" || { echo "FA
 node $S shop-trap.html --shop | grep -q "^no-sort (1)" && echo "PASS shop no-sort" || { echo "FAIL shop no-sort"; fail=1; }
 node $S shop-clean.html --shop | grep -q "^Nothing found" && echo "PASS shop clean" || { echo "FAIL shop clean"; fail=1; }
 node $S shop-trap.html | grep -q "^no-sort" && { echo "FAIL shop rule on without --shop"; fail=1; } || echo "PASS shop off by default"
+z=$(mktemp --suffix=.html)
+printf '<meta name="viewport" content="width=device-width, maximum-scale=1.5">' > $z
+node $S $z | grep -q "^zoom-blocked" && { echo "FAIL maximum-scale=1.5"; fail=1; } || echo "PASS maximum-scale=1.5"
+printf '<meta name="viewport" content="width=device-width, maximum-scale=1.0">' > $z
+node $S $z | grep -q "^zoom-blocked (1)" && echo "PASS maximum-scale=1.0" || { echo "FAIL maximum-scale=1.0"; fail=1; }
+rm -f $z
 exit $fail
