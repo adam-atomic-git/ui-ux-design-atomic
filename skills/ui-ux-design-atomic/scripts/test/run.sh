@@ -23,4 +23,5 @@ node $S shop-trap.html | grep -q "^no-sort" && { echo "FAIL shop rule on without
 node $S arrow-clean.tsx | grep -q "^Nothing found" && echo "PASS arrow clean" || { echo "FAIL arrow clean"; node $S arrow-clean.tsx; fail=1; }
 out=$(node $S arrow-trap.tsx)
 for r in click-on-div img-no-size img-no-alt; do echo "$out" | grep -q "^$r (1)" && echo "PASS arrow $r" || { echo "FAIL arrow $r"; fail=1; }; done
+node $S void-links.html | grep -q "^href-hash (2)" && echo "PASS javascript:void links" || { echo "FAIL javascript:void links"; fail=1; }
 exit $fail
