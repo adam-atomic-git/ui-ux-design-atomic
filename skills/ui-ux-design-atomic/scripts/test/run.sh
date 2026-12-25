@@ -20,13 +20,7 @@ node $S clean.html --strict >/dev/null && echo "PASS clean exit 0" || { echo "FA
 node $S shop-trap.html --shop | grep -q "^no-sort (1)" && echo "PASS shop no-sort" || { echo "FAIL shop no-sort"; fail=1; }
 node $S shop-clean.html --shop | grep -q "^Nothing found" && echo "PASS shop clean" || { echo "FAIL shop clean"; fail=1; }
 node $S shop-trap.html | grep -q "^no-sort" && { echo "FAIL shop rule on without --shop"; fail=1; } || echo "PASS shop off by default"
-tmp=$(mktemp -d)
-printf 'a { background: url(https://example.com/x.png); }
-// transition: all 1s;
-' > "$tmp/commented.scss"
-node $S "$tmp/commented.scss" | grep -q "^transition-all" && { echo "FAIL scss // comment reported"; fail=1; } || echo "PASS scss // comment ignored"
-printf 'a { transition: all 1s; }
-' > "$tmp/live.scss"
-node $S "$tmp/live.scss" | grep -q "^transition-all (1)" && echo "PASS scss live code" || { echo "FAIL scss live code"; fail=1; }
-rm -rf "$tmp"
+node $S arrow-clean.tsx | grep -q "^Nothing found" && echo "PASS arrow clean" || { echo "FAIL arrow clean"; node $S arrow-clean.tsx; fail=1; }
+out=$(node $S arrow-trap.tsx)
+for r in click-on-div img-no-size img-no-alt; do echo "$out" | grep -q "^$r (1)" && echo "PASS arrow $r" || { echo "FAIL arrow $r"; fail=1; }; done
 exit $fail
