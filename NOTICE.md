@@ -17,6 +17,10 @@ ui-ux-design-atomic is a rewrite. Rules were read, merged and reworded from thes
 - emil (MIT): `learn-from-session.md` adapts the `learn-taste` skill (signals, filter, level, never-invented why).
 - unslop (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): `real-choices.md` adapts its list of AI tells and their fixes. Credit: Damir Sokolovsky (@heydamir), https://github.com/heydamir/unslop. Changes: reworded, shortened, merged with other sources.
 
+## README image
+
+`.github/before-after.png` contains a photo that is not under this repository's MIT license: [Holds along an indoor boulder problem](https://commons.wikimedia.org/wiki/File:Holds_along_an_indoor_boulder_problem.jpg) by Bobjgalindo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: cropped, edges faded, route and labels added.
+
 ## MIT notices
 
 - emilkowalski/skills: Copyright (c) 2026 Emil Kowalski

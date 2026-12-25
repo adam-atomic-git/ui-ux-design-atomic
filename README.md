@@ -4,6 +4,10 @@ A Claude Code plugin (one skill) that helps Claude design your website, web app,
 
 Ask an AI for a page and it usually works, but it looks like every other page. Think of a very good builder with no architect. This skill is the architect.
 
+![Two homepages for the same climbing gym: a cartoon climber on pink waves without the skill, a real climbing photo with a marked route with it.](.github/before-after.png)
+
+*Made with Claude Opus 5.6, one run each. The gym is fictional. Photo: [Holds along an indoor boulder problem](https://commons.wikimedia.org/wiki/File:Holds_along_an_indoor_boulder_problem.jpg) by Bobjgalindo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped, edges faded, route and labels added.*
+
 ## What it does
 
 - **Reads first**: your colors, your font, your components, your notes. What works stays.
