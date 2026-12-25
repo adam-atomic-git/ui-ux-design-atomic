@@ -74,6 +74,10 @@ For a full design system (tokens, components, audit), see [design-system-atomic]
 
 The rules were rewritten from several open source skills, and from tests on real projects. Sources and licenses: [NOTICE.md](NOTICE.md).
 
+## Contributing
+
+Bug reports and first pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to run the checks, and the [`good first issue`](https://github.com/adam-atomic-git/ui-ux-design-atomic/labels/good%20first%20issue) label lists small tasks to start with.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

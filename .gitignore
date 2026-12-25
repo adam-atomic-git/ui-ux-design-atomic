@@ -3,3 +3,4 @@ __pycache__/
 node_modules/
 # Your own layer (tastes, recipes): never published.
 skills/ui-ux-design-atomic/private
+demo/

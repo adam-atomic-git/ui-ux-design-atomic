@@ -1,0 +1,17 @@
+name: Idea
+description: A rule to add, a kind of page to support, something to make easier.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The page or screen you were working on, and what got in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+    validations:
+      required: false
