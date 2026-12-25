@@ -72,14 +72,39 @@ const LONG_DASH = new RegExp(String.fromCharCode(8212), "g");
 
 // --- Rules. kind "text" runs on visible text only; the others on the source without comments.
 const re = (rx) => (s) => [...s.matchAll(rx)].map((m) => m.index);
+// Reads full opening tags (<img ...>, <div ...>) without stopping at `>` inside JSX `{...}` expressions (like `=>`) or quotes.
+function openTags(s, startRe) {
+  const out = [];
+  for (const m of s.matchAll(startRe)) {
+    let i = m.index + m[0].length, brace = 0, q = null;
+    while (i < s.length) {
+      const c = s[i];
+      if (q) {
+        if (c === "\\" && i + 1 < s.length) { i += 2; continue; }
+        if (c === q) q = null;
+      } else if (c === '"' || c === "'" || c === "`") {
+        q = c;
+      } else if (c === "{") {
+        brace++;
+      } else if (c === "}" && brace > 0) {
+        brace--;
+      } else if (c === ">" && brace === 0) {
+        out.push({ index: m.index, tag: s.slice(m.index, i + 1) });
+        break;
+      }
+      i++;
+    }
+  }
+  return out;
+}
 const RULES = [
   // Floor (core.md, vercel web interface guidelines)
   { id: "transition-all", group: "floor", fix: "list the properties (transform, opacity)", run: re(/transition(-property)?\s*:\s*all\b|\btransition-all\b/g) },
   { id: "outline-none", group: "floor", fix: "keep a visible focus: style :focus-visible in the same file", run: (s) => /focus-visible/.test(s) ? [] : re(/outline\s*:\s*(none|0)\b|\boutline-none\b/g)(s) },
   { id: "zoom-blocked", group: "floor", fix: "remove user-scalable=no / maximum-scale=1: people must be able to zoom", run: re(/user-scalable\s*=\s*(no|0)\b|maximum-scale\s*=\s*1(\.0)?\b/g) },
-  { id: "click-on-div", group: "floor", fix: "<button> for an action, <a href> for a link", markup: true, run: (s) => [...s.matchAll(/<(div|span|li|td|p|section)\b[^>]*\bon(click|Click)\s*=\s*(.{0,60})/g)].filter((m) => !/stopPropagation/.test(m[3])).map((m) => m.index) },
-  { id: "img-no-size", group: "floor", fix: "width and height on <img> (no layout shift)", markup: true, run: (s) => [...s.matchAll(/<img\b[^>]*>/g)].filter((m) => !/\bwidth\s*=/.test(m[0]) || !/\bheight\s*=/.test(m[0])).map((m) => m.index) },
-  { id: "img-no-alt", group: "floor", fix: 'alt text, or alt="" when decorative', markup: true, run: (s) => [...s.matchAll(/<img\b[^>]*>/g)].filter((m) => !/\balt\s*=/.test(m[0])).map((m) => m.index) },
+  { id: "click-on-div", group: "floor", fix: "<button> for an action, <a href> for a link", markup: true, run: (s) => openTags(s, /<(div|span|li|td|p|section)\b/g).filter((t) => { const m = t.tag.match(/\bon(click|Click)\s*=\s*([\s\S]{0,60})/); return m && !/stopPropagation/.test(m[2]); }).map((t) => t.index) },
+  { id: "img-no-size", group: "floor", fix: "width and height on <img> (no layout shift)", markup: true, run: (s) => openTags(s, /<img\b/g).filter((t) => !/\bwidth\s*=/.test(t.tag) || !/\bheight\s*=/.test(t.tag)).map((t) => t.index) },
+  { id: "img-no-alt", group: "floor", fix: 'alt text, or alt="" when decorative', markup: true, run: (s) => openTags(s, /<img\b/g).filter((t) => !/\balt\s*=/.test(t.tag)).map((t) => t.index) },
   { id: "href-hash", group: "floor", fix: "a real target, or a <button> for an action", markup: true, run: re(/href\s*=\s*["']#["']/g) },
   { id: "placeholder-left", group: "floor", fix: "fill it with the real content, or remove the element and list what is missing in the report", kind: "text", run: re(/\[[^\]\n<>]*[A-Za-zÀ-ÿ]{2,}[^\]\n<>]*\]|lorem ipsum|\b(TODO|TBD|FIXME)\b/gi) },
   { id: "three-dots", group: "floor", fix: "… (one character), not ...", kind: "text", run: re(/(?<!\.)\.\.\.(?!\.)/g) },
