@@ -1,0 +1,2 @@
+.a:focus { outline: 0.125rem solid blue; }
+.b:focus { outline: 0.5px solid red; }
