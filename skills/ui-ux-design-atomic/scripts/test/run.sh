@@ -30,4 +30,6 @@ node $S outline-trap.css | grep -q "^outline-none (4)" && echo "PASS zero outlin
 for file in outline-inline.html outline-inline.jsx; do
   node $S "$file" | grep -q "^outline-none (1)" && echo "PASS $file" || { echo "FAIL $file"; fail=1; }
 done
+node $S transition-all-clean.css --strict >/dev/null && echo "PASS transition-all clean" || { echo "FAIL transition-all clean"; fail=1; }
+node $S transition-all-trap.css | grep -q "^transition-all (3)" && echo "PASS transition-all trap" || { echo "FAIL transition-all trap"; fail=1; }
 exit $fail
