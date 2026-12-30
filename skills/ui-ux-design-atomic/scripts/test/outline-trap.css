@@ -1,0 +1,4 @@
+.a:focus { outline: 0; }
+.b:focus { outline: none; }
+.c:focus { outline: 0px; }
+.d:focus { outline: 0.0rem solid blue; }
