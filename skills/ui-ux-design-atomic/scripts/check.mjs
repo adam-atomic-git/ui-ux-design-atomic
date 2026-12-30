@@ -99,9 +99,7 @@ function openTags(s, startRe) {
 }
 const RULES = [
   // Floor (core.md, vercel web interface guidelines)
-  { id: "transition-all", group: "floor", fix: "list the properties (transform, opacity)", run: re(/transition(-property)?\s*:\s*all\b|\btransition-all\b/g) },
-  { id: "outline-none", group: "floor", fix: "keep a visible focus: style :focus-visible in the same file", run: (s) => /focus-visible/.test(s) ? [] : re(/outline\s*:\s*(?:none\b|0+(?:\.0+)?[a-z]*(?![\w.]))|\boutline-none\b/g)(s) },
-  { id: "zoom-blocked", group: "floor", fix: "remove user-scalable=no / maximum-scale=1: people must be able to zoom", run: re(/user-scalable\s*=\s*(no|0)\b|maximum-scale\s*=\s*1(\.0+)?(?![\d.])/g) },
+  { id: "transition-all", group: "floor", fix: "list the properties (transform, opacity)", run: re(/transition(?:-property)?\s*:(?![^;{}\n]*--all\b)[^;{}\n]*(?<![-\w])all(?![-\w])|\btransition-all\b/gi) },  { id: "zoom-blocked", group: "floor", fix: "remove user-scalable=no / maximum-scale=1: people must be able to zoom", run: re(/user-scalable\s*=\s*(no|0)\b|maximum-scale\s*=\s*1(\.0+)?(?![\d.])/g) }, { id: "outline-none", group: "floor", fix: "keep a visible focus: style :focus-visible in the same file", run: (s) => /focus-visible/.test(s) ? [] : re(/outline\s*:\s*(?:none\b|0+(?:\.0+)?[a-z]*(?![\w.]))|\boutline-none\b/g)(s) },
   { id: "click-on-div", group: "floor", fix: "<button> for an action, <a href> for a link", markup: true, run: (s) => openTags(s, /<(div|span|li|td|p|section)\b/g).filter((t) => { const m = t.tag.match(/\bon(click|Click)\s*=\s*([\s\S]{0,60})/); return m && !/stopPropagation/.test(m[2]); }).map((t) => t.index) },
   { id: "img-no-size", group: "floor", fix: "width and height on <img> (no layout shift)", markup: true, run: (s) => openTags(s, /<img\b/g).filter((t) => !/\bwidth\s*=/.test(t.tag) || !/\bheight\s*=/.test(t.tag)).map((t) => t.index) },
   { id: "img-no-alt", group: "floor", fix: 'alt text, or alt="" when decorative', markup: true, run: (s) => openTags(s, /<img\b/g).filter((t) => !/\balt\s*=/.test(t.tag)).map((t) => t.index) },

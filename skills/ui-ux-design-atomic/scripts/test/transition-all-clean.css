@@ -1,0 +1,2 @@
+.c1 { transition: opacity .2s; all: unset; }
+.c2 { transition: opacity var(--all-fast); }
